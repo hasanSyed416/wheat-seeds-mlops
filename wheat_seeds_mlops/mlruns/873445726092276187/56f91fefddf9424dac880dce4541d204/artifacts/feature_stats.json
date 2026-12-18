@@ -1,0 +1,37 @@
+{
+  "area": {
+    "min": 10.79,
+    "max": 21.18,
+    "median": 14.46
+  },
+  "perimeter": {
+    "min": 12.57,
+    "max": 17.21,
+    "median": 14.4
+  },
+  "compactness": {
+    "min": 0.8081,
+    "max": 0.9183,
+    "median": 0.8735
+  },
+  "kernel_length": {
+    "min": 4.902,
+    "max": 6.675,
+    "median": 5.585
+  },
+  "kernel_width": {
+    "min": 2.63,
+    "max": 4.033,
+    "median": 3.268
+  },
+  "asymmetry_coefficient": {
+    "min": 0.903,
+    "max": 8.315,
+    "median": 3.824
+  },
+  "groove_length": {
+    "min": 4.605,
+    "max": 6.55,
+    "median": 5.275
+  }
+}

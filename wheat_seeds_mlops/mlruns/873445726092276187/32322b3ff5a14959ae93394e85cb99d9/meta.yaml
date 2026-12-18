@@ -1,0 +1,14 @@
+artifact_uri: file:///workspace/scratch/be6b93c8e90b/wheat_seeds_csv_mlops/mlruns/873445726092276187/32322b3ff5a14959ae93394e85cb99d9/artifacts
+end_time: 1797605180606
+entry_point_name: ''
+experiment_id: '873445726092276187'
+lifecycle_stage: active
+run_id: 32322b3ff5a14959ae93394e85cb99d9
+run_name: wide
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797605172363
+status: 3
+tags: []
+user_id: Ashi

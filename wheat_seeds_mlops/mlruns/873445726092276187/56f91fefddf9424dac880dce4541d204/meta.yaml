@@ -1,0 +1,15 @@
+artifact_uri: file:///workspace/scratch/be6b93c8e90b/wheat_seeds_csv_mlops/mlruns/873445726092276187/56f91fefddf9424dac880dce4541d204/artifacts
+end_time: 1797603661650
+entry_point_name: ''
+experiment_id: '873445726092276187'
+lifecycle_stage: active
+run_id: 56f91fefddf9424dac880dce4541d204
+run_name: held-out-evaluation
+run_uuid: 56f91fefddf9424dac880dce4541d204
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797603661623
+status: 3
+tags: []
+user_id: agent

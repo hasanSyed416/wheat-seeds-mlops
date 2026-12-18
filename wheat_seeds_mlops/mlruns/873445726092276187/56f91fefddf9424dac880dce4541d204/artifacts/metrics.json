@@ -1,0 +1,13 @@
+{
+  "selected_model": "compact",
+  "selected_run_id": "f5651321958a491fbfc3c94ec8caabd6",
+  "seed": 42,
+  "test_rows": 40,
+  "accuracy": 0.95,
+  "macro_precision": 0.9555555555555556,
+  "macro_recall": 0.9523809523809524,
+  "macro_f1": 0.9505494505494506,
+  "macro_roc_auc_ovr": 0.9981345814679149,
+  "test_log_loss": 0.11016918501895497,
+  "data_sha256": "8748e7a00d18f93e48e4bc73435ab5edea98f5fa0ffa0a8e871330cbfd3259f5"
+}

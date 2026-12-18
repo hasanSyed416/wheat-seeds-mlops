@@ -1,0 +1,15 @@
+artifact_uri: file:///workspace/scratch/be6b93c8e90b/wheat_seeds_csv_mlops/mlruns/873445726092276187/ba09394ec6d046bb99729b6779a055ef/artifacts
+end_time: 1797603660435
+entry_point_name: ''
+experiment_id: '873445726092276187'
+lifecycle_stage: active
+run_id: ba09394ec6d046bb99729b6779a055ef
+run_name: wide
+run_uuid: ba09394ec6d046bb99729b6779a055ef
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797603657570
+status: 3
+tags: []
+user_id: agent
